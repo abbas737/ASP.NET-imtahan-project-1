@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ASP.NET 16 TaskFlow with ownership.props" />
+</Project>

@@ -1,0 +1,6 @@
+@ASP.NET_16_TaskFlow_with_ownership_HostAddress = http://localhost:5015
+
+GET {{ASP.NET_16_TaskFlow_with_ownership_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
